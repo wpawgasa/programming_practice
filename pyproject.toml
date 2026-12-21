@@ -6,7 +6,7 @@ requires-python = ">=3.12"
 
 [tool.pytest.ini_options]
 pythonpath = ["."]
-testpaths = ["data_structures"]
+testpaths = ["data_structures", "algorithms"]
 addopts = "-q"
 
 [tool.ruff]
